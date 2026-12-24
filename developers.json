@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Mark Zuckerberg",
+    "experience": 2,
+    "skills": [
+      "React",
+      "React Native",
+      "Python"
+    ]
+  },
+  {
+    "name": "Sam Altman",
+    "experience": 2,
+    "skills": [
+      "JavaScript",
+      "Node.js",
+      "Python"
+    ]
+  },
+  {
+    "name": "Sam Altman",
+    "experience": 2,
+    "skills": [
+      "JavaScript",
+      "Node.js",
+      "Python"
+    ]
+  }
+]

@@ -18,7 +18,7 @@ third_developer = {
     "skills": ["JavaScript", "Node.js", "Python"]
 }
 
-with open("developers.json", "r") as file:
+with open("developers.json", "r") as file:\
     json_data = json.load(file)
 
 developers = [developer for developer in json_data if developer["name"] != "Elon Musk"]

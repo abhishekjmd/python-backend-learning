@@ -1,6 +1,6 @@
 import os 
 import shutil
-import time
+from pathlib import Path
 # with open("developers.txt", "w") as file:
 #     for i in range(3):
 #         name = input("Enter developer name: ")
@@ -162,4 +162,60 @@ import time
 # elif os.path.exists("file_storage/developers.json"):
 #      print(True)
 
-shutil.rmtree("ai_engineer")
+# shutil.rmtree("ai_engineer")
+file = Path("company/backend/python/developers.json")
+# file = Path("file_storage/developers.json")
+file2 = Path("practice")
+
+# print(file.exists())
+# print(file.is_file())
+
+# print(file2.exists())
+# print(file2.is_file())
+
+# print(file)
+# print(type(file))
+
+# print(file.name)
+# print(file.stem)
+# print(file.suffix)
+# print(file.parent)
+
+
+folder = Path("employee_management")
+folder.mkdir(parents=True, exist_ok=True)
+
+# print(folder.exists())
+# print(folder.is_dir())
+
+# for item in folder.iterdir():
+#     print(item)
+
+
+# with open("employee_management/employees.txt", "a") as file:
+#     file.write("Abhishek Tiwari")
+
+# with open("employee_management/department.txt", "a") as file:
+#     file.write("Engineering")    
+
+# folder_path = Path("employee_management/HR")
+# folder_path.mkdir(parents=True, exist_ok=True)
+
+# for item in folder.iterdir():
+#     print(item)
+#     print("is directory",item.is_dir())
+#     print("is file",item.is_file())
+
+# file = Path("employee_management/employees.txt")
+# print(file.read_text())
+
+# file.write_text("Rajdip Sinha\nRishav Sharma")
+# print(file.read_text())
+
+# file_path = Path("employee_management/backend_developers.txt")
+# with file_path.open("a") as file:
+#     file.write("\nRahul")
+# print(file_path.read_text())    
+
+# folder = Path("exception_handling")
+# folder.mkdir()
